@@ -15,7 +15,7 @@
     <groupId>com.ganesh.appsec</groupId>
     <artifactId>spring-boot-appsec-framework</artifactId>
     <version>1.0.0</version>
-    <name>Enterprise Java Application Security & Automation Framework</name>
+    <name>Enterprise Java Application Security and Automation Framework</name>
 
     <properties>
         <java.version>17</java.version>
