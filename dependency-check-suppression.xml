@@ -1,9 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suppressions xmlns="https://github.io">
-    <!-- Example False-Positive Suppression Template with Expiry Date
-    <suppress until="2027-01-01Z">
-        <notes><![CDATA[Verified unreachable in our Spring Boot configuration.]]></notes>
-        <cve>CVE-2024-00000</cve>
-    </suppress>
-    -->
+    <!-- Example False-Positive Suppression Template with Expiry Date -->
 </suppressions>
