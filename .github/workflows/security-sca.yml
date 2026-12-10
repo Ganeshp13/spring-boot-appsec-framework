@@ -31,9 +31,10 @@ jobs:
 
       - name: Run OWASP Dependency-Check Scan
         run: |
-          mvn org.owasp:dependency-check-maven:check \
-            -DfailBuildOnCVSS=7 \
-            -DnvdApiKey=${{ secrets.NVD_API_KEY }}
+          mvn org.owasp:dependency-check-maven:10.0.4:check \
+          -DfailBuildOnCVSS=7 \
+          -DnvdApiDelay=10000
+
 
       - name: Upload Dependency-Check HTML Report
         if: always()
