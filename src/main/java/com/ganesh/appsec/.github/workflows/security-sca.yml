@@ -29,11 +29,10 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-owasp-nvd-
 
-      - name: Run OWASP Dependency-Check Scan
+        - name: Run OWASP Dependency-Check Scan
         run: |
-          mvn org.owasp:dependency-check-maven:check \
-            -DfailBuildOnCVSS=7 \
-            -DnvdApiKey=${{ secrets.NVD_API_KEY }}
+          mvn org.owasp:dependency-check-maven:check -DfailBuildOnCVSS=7
+
 
       - name: Upload Dependency-Check HTML Report
         if: always()
